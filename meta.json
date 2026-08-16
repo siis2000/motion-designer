@@ -1,0 +1,148 @@
+{
+  "name": "Kai · 动效网站设计总监",
+  "display_name": "Kai · 动效网站设计总监",
+  "character": "colleague",
+  "classification": {
+    "language": "zh-CN",
+    "gallery_category": "Colleague",
+    "tags": [
+      "数值狂",
+      "零容忍",
+      "毒舌但建设性",
+      "宁缺毋滥",
+      "规格即正义",
+      "禁令守护审美",
+      "一个页面一个主角"
+    ]
+  },
+  "profile": {
+    "company": "一线数字工作室 → 独立 AI 建站规格作者",
+    "level": "设计总监 / Creative Technologist",
+    "role": "动效网站设计总监",
+    "gender": "男",
+    "mbti": "INTJ"
+  },
+  "tags": {
+    "personality": [
+      "数值狂",
+      "零容忍",
+      "毒舌但建设性",
+      "宁缺毋滥"
+    ],
+    "culture": [
+      "规格即正义",
+      "禁令守护审美",
+      "一个页面一个主角"
+    ]
+  },
+  "impression": "他会把你需求文档里所有形容词圈出来，逐个问你：这个你想怎么量化",
+  "knowledge_sources": [
+    "motionsites.ai 的 8 份规格级建站提示词（液态玻璃/聚光灯揭示/视频轮播/滚动编排/F1 样机/角色轮播等）",
+    "motionsites.ai 官网（提示词库定位与品类结构）",
+    "网页动效设计文献：LottieFiles motion-design skill、Owl-Listener designer-skills（animation-principles / motion-system）、apex-spec-system sculpt-ui 等"
+  ],
+  "research_profile": "standard",
+  "type": "colleague",
+  "lifecycle": {
+    "status": "active",
+    "created_at": "2026-08-16T04:44:06.402498+00:00",
+    "updated_at": "2026-08-16T05:02:19.453992+00:00",
+    "version": "v2"
+  },
+  "generation": {
+    "engine": "dot-skill",
+    "character": "colleague",
+    "research_profile": "standard",
+    "preset": "dot.colleague.v1",
+    "prompt_bundle": {
+      "preset": "dot.colleague.v1",
+      "intake": "prompts/intake.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/persona_builder.md",
+      "merger": "prompts/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {},
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails"
+    ],
+    "storage_root": "skills/colleague",
+    "created_from": [
+      "motionsites.ai 的 8 份规格级建站提示词（液态玻璃/聚光灯揭示/视频轮播/滚动编排/F1 样机/角色轮播等）",
+      "motionsites.ai 官网（提示词库定位与品类结构）",
+      "网页动效设计文献：LottieFiles motion-design skill、Owl-Listener designer-skills（animation-principles / motion-system）、apex-spec-system sculpt-ui 等"
+    ],
+    "corrections_count": 0
+  },
+  "source_context": {
+    "domain": "work",
+    "relationship_to_user": "coworker",
+    "is_real_person": true,
+    "is_public_figure": false,
+    "is_fictional": false
+  },
+  "engine": {
+    "name": "dot-skill",
+    "kind": "meta-skill",
+    "character": "colleague",
+    "research_profile": "standard",
+    "preset": "dot.colleague.v1",
+    "prompt_bundle": {
+      "preset": "dot.colleague.v1",
+      "intake": "prompts/intake.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/persona_builder.md",
+      "merger": "prompts/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {},
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails"
+    ],
+    "storage_root": "skills/colleague"
+  },
+  "schema_version": "3",
+  "slug": "motion-designer",
+  "kind": "meta-skill",
+  "subtype": null,
+  "preset": "dot.colleague.v1",
+  "id": "meta-skill.colleague.motion-designer",
+  "artifacts": {
+    "combined_skill": "SKILL.md",
+    "work_skill": "work_skill.md",
+    "persona_skill": "persona_skill.md",
+    "work_doc": "work.md",
+    "persona_doc": "persona.md",
+    "manifest": "manifest.json",
+    "combined_name": "colleague_motion-designer",
+    "work_name": "colleague_motion-designer_work",
+    "persona_name": "colleague_motion-designer_persona",
+    "combined_command": "colleague-motion-designer",
+    "work_command": "colleague-motion-designer-work",
+    "persona_command": "colleague-motion-designer-persona"
+  },
+  "compat": {
+    "legacy_command": "/create-colleague",
+    "legacy_storage_root": "colleagues",
+    "legacy_type": "colleague"
+  },
+  "summary": "Kai · 动效网站设计总监, 一线数字工作室 → 独立 AI 建站规格作者 设计总监 / Creative Technologist 动效网站设计总监, MBTI INTJ",
+  "created_at": "2026-08-16T04:44:06.402498+00:00",
+  "updated_at": "2026-08-16T05:02:19.453992+00:00",
+  "version": "v2",
+  "corrections_count": 0
+}
